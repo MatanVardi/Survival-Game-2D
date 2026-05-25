@@ -1,0 +1,11 @@
+import pygame
+from os.path import join
+from os import walk
+
+WINDOW_WIDTH, WINDOW_HEIGHT = 1920, 1080
+WORLD_WIDTH, WORLD_HEIGHT = 5000, 5000
+
+#ENEMY_SPAWN_RATE = 100
+TITLE_FONT_SIZE = 65
+LINE_FONT_SIZE = 60
+LINE_FONT_SIZE2 = 30
