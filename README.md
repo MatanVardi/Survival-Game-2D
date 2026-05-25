@@ -1,1 +1,1 @@
-This is a school project that I made in 3 days. All of the drawings here were made by me using the Aseprite tool.
+A custom 2D survival game built from scratch in just 3 days as a school project. This project covers everything from core game mechanics to custom asset creation.
